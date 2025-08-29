@@ -1,0 +1,4 @@
+16:16:0 =>[error] first log message!
+16:16:0 =>[error] /home/lwj/Desktop/mprpc/example/callee/friendservice.cc:main:43
+16:16:0 =>[info] service_name:FriendServiceRpc
+16:16:0 =>[info] method_name:GetFriendsList
